@@ -513,6 +513,62 @@ body {
     opacity: 0.8;
 }
 
+/* NeurIPS 2026 additions */
+a.badge {
+    color: var(--white);
+    text-decoration: none;
+}
+
+.hero-banner {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.95);
+    color: var(--primary-color);
+    padding: 0.5rem 1.25rem;
+    border-radius: 2rem;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+.pub-section-heading {
+    font-size: 1.35rem;
+    margin: 2.5rem 0 1rem;
+    color: var(--text-dark);
+}
+
+.pub-status {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--text-light);
+}
+
+.research-subtitle a,
+.timeline-content a,
+.contact-info a:not(.social-link) {
+    color: var(--primary-color);
+}
+
+.qr-card {
+    display: inline-block;
+    background-color: var(--white);
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.qr-card img {
+    display: block;
+    width: 200px;
+    height: 200px;
+}
+
+.qr-card p {
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: var(--text-light);
+}
+
 /* Responsive Design */
 @media (max-width: 768px) {
     .hero-title {
